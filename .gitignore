@@ -1,0 +1,8 @@
+/build*/
+/out/
+*.user
+*.exe
+*.pdb
+*.zip
+*.tar.gz
+__pycache__/

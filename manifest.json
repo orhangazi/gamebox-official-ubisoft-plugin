@@ -1,0 +1,24 @@
+{
+  "id": "gamebox.ubisoft",
+  "platform": "ubisoft",
+  "storeId": 8,
+  "type": "store",
+  "name": "Ubisoft Connect",
+  "author": "GameBOX",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "platforms": [
+    "windows-x64"
+  ],
+  "entryPoint": "plugin.exe",
+  "capabilities": [
+    "authentication",
+    "library",
+    "getInstalledGames",
+    "install",
+    "launch"
+  ],
+  "maxDownloads": 1,
+  "progressScope": "absoluteBytes",
+  "dependencies": []
+}
